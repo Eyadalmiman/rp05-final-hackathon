@@ -1,9 +1,17 @@
 # Hackathon Team Sign-up
 
-Write one sentence here that describes your product.
+## About
 
-How to use it:
+This tool checks whether student hackathon teams meet the registration rules and tracks their 24-hour grace period if a member drops out.
 
-How to add a change:
+## How to use it
 
-Team:
+1. Call `can_register(members, has_designer, hours_before_start)` with your team size, whether you have a designer, and hours left before the event starts.
+
+2. Confirm `can_register` returns `True` (3 to 5 members, at least 1 designer, and at least 48 hours before start).
+
+3. If a member drops out, call `team_status(members, hours_since_drop)` to see whether the team is `"active"`, `"waiting"` during its 24-hour grace period, or `"cancelled"`.
+
+## How to add a change
+
+## Team
