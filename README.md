@@ -21,3 +21,11 @@ This tool checks whether student hackathon teams meet the registration rules and
 3. Wait for a teammate to review and approve your Pull Request before merging into `main`.
 
 ## Team
+
+Eyad Almiman - Product Owner
+
+Eyad Almiman - Software Developer
+
+Eyad Almiman - QA Tester
+
+Eyad Almiman - QA Engineer
