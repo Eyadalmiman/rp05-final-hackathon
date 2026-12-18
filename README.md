@@ -14,4 +14,10 @@ This tool checks whether student hackathon teams meet the registration rules and
 
 ## How to add a change
 
+1. Create a new branch from `main` using your name or task (for example `docs-eyad` or `tests-eyad`).
+
+2. Make your edits, commit them with a clear message, and open a Pull Request into `main` using the repository template.
+
+3. Wait for a teammate to review and approve your Pull Request before merging into `main`.
+
 ## Team
