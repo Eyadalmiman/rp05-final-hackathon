@@ -22,10 +22,4 @@ This tool checks whether student hackathon teams meet the registration rules and
 
 ## Team
 
-Eyad Almiman - Product Owner
-
-Eyad Almiman - Software Developer
-
-Eyad Almiman - QA Tester
-
-Eyad Almiman - QA Engineer
+Eyad Almiman - Product Owner, Software Developer, QA Tester and QA Engineer
